@@ -7,5 +7,5 @@ import { Component } from '@angular/core';
   styleUrl: './whatsapp-button.component.css'
 })
 export class WhatsappButtonComponent {
-  readonly whatsappUrl = 'https://wa.me/5511999999999';
+  readonly whatsappUrl = 'https://wa.me/5511976234592';
 }
