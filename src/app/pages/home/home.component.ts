@@ -29,33 +29,33 @@ export class HomeComponent implements OnInit, OnDestroy {
 
   readonly slides = [
     {
-      desktopImage: 'assets/mysk/summer-26-10-26/11082-modelo-1.jpg',
-      mobileImage: 'assets/mysk/summer-26-10-26/11082-modelo-1.jpg',
-      alt: 'Imagem do catálogo The Greek Escape',
-      link: '/catalogo/Kaele/The Greek Escape'
+      desktopImage: 'assets/esmeral/the-holiday-closet/38767-modelo-2.jpg',
+      mobileImage: 'assets/esmeral/the-holiday-closet/38767-modelo-2.jpg',
+      alt: 'Imagem do catálogo The Holiday Closet',
+      link: '/catalogo/esmeral/The Holiday Closet'
     },
     {
-      desktopImage: 'assets/esmeral/night-edition-26-10/39727-modelo-1.jpg',
-      mobileImage: 'assets/esmeral/night-edition-26-10/39727-modelo-1.jpg',
-      alt: 'Imagem do catálgo Thaci Mesquita',
-      link: '/catalogo/Esmeral/Thaci Mesquita'
+      desktopImage: 'assets/mysk/summer-27/11320-modelo-1.jpg',
+      mobileImage: 'assets/mysk/summer-27/11320-modelo-1.jpg',
+      alt: 'Imagem do catálgo da Mysk',
+      link: '/catalogo/Mysk/Summer 27'
     },
     {
-      desktopImage: 'assets/esmeral/alto-verao-27/39785-1.jpg',
-      mobileImage: 'assets/esmeral/alto-verao-27/39785-1.jpg',
-      alt: 'Imagem do catálogo The Greek Escape',
-      link: '/catalogo/Kaele/The Greek Escape'
+      desktopImage: 'assets/esmeral/the-holiday-closet/39874-modelo-1.jpg',
+      mobileImage: 'assets/esmeral/the-holiday-closet/39874-modelo-1.jpg',
+      alt: 'Imagem do catálogo The Holiday Closet',
+      link: '/catalogo/esmeral/The Holiday Closet'
     },
   ];
 
   private readonly heroImages = [
-    'assets/mysk/summer-26-10-26/11232-modelo-1.jpg',
-    'assets/mysk/summer-26-10-26/11268-modelo-1.jpg',
-    'assets/mysk/summer-26-10-26/11241-modelo-1.jpg',
-    'assets/mysk/summer-26-10-26/11273-modelo-1.jpg',
-    'assets/kaele/26-10-26/8330-modelo-1.jpg',
-    'assets/kaele/26-10-26/8332-modelo-1.jpg',
-    'assets/kaele/26-10-26/8347-modelo-1.jpg'
+    'assets/esmeral/the-holiday-closet/39784-modelo-1.jpg',
+    'assets/esmeral/the-holiday-closet/39875-modelo-1.jpg',
+    'assets/esmeral/the-holiday-closet/38766-modelo-1.jpg',
+    'assets/esmeral/the-holiday-closet/39803-modelo-1.jpg',
+    'assets/mysk/summer-27/11300-modelo-5.jpg',
+    'assets/mysk/summer-27/11313-modelo-3.jpg',
+    'assets/mysk/summer-27/11317-modelo-1.jpg'
   ];
 
   readonly heroSlides = [...this.heroImages, ...this.heroImages];
@@ -76,7 +76,7 @@ export class HomeComponent implements OnInit, OnDestroy {
     const catalogOne = products
       .filter(product =>
         product.brand?.trim().toLowerCase() === 'mysk' &&
-        product.catalog?.trim().toLowerCase() === 'summer 26' &&
+        product.catalog?.trim().toLowerCase() === 'summer 27' &&
         product.images?.length > 1
       )
       .slice(0, 5);
@@ -84,7 +84,7 @@ export class HomeComponent implements OnInit, OnDestroy {
     const catalogTwo = products
       .filter(product =>
         product.brand?.trim().toLowerCase() === 'esmeral' &&
-        product.catalog?.trim().toLowerCase() === 'night edition' &&
+        product.catalog?.trim().toLowerCase() === 'the holiday closet' &&
         product.images?.length > 1
       )
       .slice(0, 5);

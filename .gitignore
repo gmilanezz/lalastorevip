@@ -3,3 +3,4 @@ dist/
 .angular/
 .DS_Store
 comandos_comentarios.txt
+deploy.ps1

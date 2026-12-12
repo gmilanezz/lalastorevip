@@ -16,14 +16,11 @@ const LEGACY_BRANDS_KEY = 'admin-brands';
 const LEGACY_CATALOGS_KEY = 'admin-catalogs-by-brand';
 
 const DEFAULT_STATE: CatalogState = {
-  brands: ['Cashier', 'Esmeral', 'Kaele', 'Mysk', 'Kesses'],
+  brands: ['Esmeral', 'Kaele', 'Mysk',],
   catalogs: [
-    { brand: 'Cashier', catalog: 'Golden Hours' },
-    { brand: 'Esmeral', catalog: 'Alto Verão 27' },
-    { brand: 'Esmeral', catalog: 'Night Edition' },
+    { brand: 'Esmeral', catalog: 'The Holiday Closet' },
     { brand: 'Kaele', catalog: 'Catálogo 1' },
-    { brand: 'Mysk', catalog: 'Summer 26  ' },
-    { brand: 'Kesses', catalog: 'Catálogo 1' },
+    { brand: 'Mysk', catalog: 'Summer 27' },
   ]
 };
 
